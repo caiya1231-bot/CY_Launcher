@@ -1,0 +1,29 @@
+# 构建产物
+/bin/
+/build/
+/build_verify/
+/debug/
+/dist/
+/release/
+/obj/
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.log
+Makefile*
+*.Debug
+*.Release
+.qmake.stash
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.user
+*.user.*
+*.autosave
+
+# 备份与临时目录
+/_backup_*/
+/tmp/
